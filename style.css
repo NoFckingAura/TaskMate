@@ -1,0 +1,28 @@
+/* Member 2 Contribution: Hover and Focus Effects */
+
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #8b5cf6;
+    outline-offset: 2px;
+}
+
+.task-item {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-item:hover {
+    transform: translateY(-3px);
+}
