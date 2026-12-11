@@ -4,14 +4,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TaskMate - Student Task Manager</title>
+    <title>TaskMate | Student Task Manager</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Welcome to TaskMate!</h1>
-    <p>Your personal student task manager.</p>
+    <div class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">✓</span>
+                <h2>TaskMate</h2>
+            </div>
+            <p>Student Task Manager</p>
+        </header>
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome">
+            <h1>Welcome back! 👋</h1>
+            <p>Manage your tasks and stay productive.</p>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <p>Total Tasks</p>
+                <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Pending Tasks</p>
+                <h2 id="pendingTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Completed Tasks</p>
+                <h2 id="completedTasks">0</h2>
+            </div>
+
+        </section>
+
+        <!-- ADD TASK FORM -->
+        <section class="task-form">
+
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                    required
+                >
+
+                <input
+                    type="date"
+                    id="taskDate"
+                    required
+                >
+
+                <button type="submit" id="addTaskBtn">
+                    + Add Task
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- TASK LIST -->
+        <section class="task-section">
+
+            <div class="task-heading">
+                <h2>My Tasks</h2>
+
+                <select id="taskFilter">
+                    <option value="all">All Tasks</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </div>
+
+            <div id="taskList">
+                <!-- Tasks will appear here -->
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 TaskMate | Student Task Manager</p>
+            <p>Stay organized. Stay productive.</p>
+        </footer>
+
+    </div>
 
     <script src="script.js"></script>
+
 </body>
 </html>
